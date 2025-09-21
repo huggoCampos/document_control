@@ -1,0 +1,179 @@
+/* General Body & Font Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    margin: 0;
+}
+
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Header, Navigation, and Profile */
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+    flex-shrink: 0;
+}
+
+.logo h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #34495e;
+}
+
+.main-nav {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #555;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: #f1f3f5;
+    color: #0056b3;
+}
+
+.nav-link.active {
+    background-color: #e9ecef;
+    color: #007bff;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 24px;
+    transition: background-color 0.2s;
+}
+
+.user-profile:hover {
+    background-color: #f1f3f5;
+}
+
+.user-profile .profile-info {
+    text-align: right;
+}
+
+.user-profile .profile-info p {
+    margin: 0;
+    line-height: 1.2;
+}
+
+.user-profile .user-name {
+    font-weight: 500;
+}
+
+.user-profile .user-id {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.user-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Main Content Area */
+.main-content {
+    padding: 2rem;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.welcome-message {
+    margin-bottom: 2rem;
+}
+
+.welcome-message h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.welcome-message p {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+}
+
+/* Statistics Grid & Cards */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.stat-card {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.stat-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.stat-header .material-symbols-outlined {
+    font-size: 2.5rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+    color: white;
+}
+
+.stat-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #34495e;
+}
+
+.stat-value {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 0;
+    text-align: right;
+    color: #2c3e50;
+}
+
+/* Card Colors */
+.stat-card.blue { border-color: #007bff; }
+.stat-card.blue .material-symbols-outlined { background-color: #007bff; }
+
+.stat-card.orange { border-color: #f76707; }
+.stat-card.orange .material-symbols-outlined { background-color: #f76707; }
+
+.stat-card.purple { border-color: #6741d9; }
+.stat-card.purple .material-symbols-outlined { background-color: #6741d9; }
+
+.stat-card.green { border-color: #28a745; }
+.stat-card.green .material-symbols-outlined { background-color: #28a745; }
